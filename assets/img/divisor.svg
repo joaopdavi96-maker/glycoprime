@@ -1,0 +1,21 @@
+<svg width="162" height="39" viewBox="0 0 162 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="divisor">
+<path id="shape" d="M79.0402 39C44.1308 39 44.1308 0 0 0H161.374C116.584 0 109.339 39 79.0402 39Z" fill="url(#paint0_linear_88068_3953)"/>
+<g id="seta">
+<g id="Vector">
+<path d="M72.4531 16.856L80.3571 24.7882L88.2612 16.856" fill="url(#paint1_linear_88068_3953)"/>
+<path d="M72.4531 16.856L80.3571 24.7882L88.2612 16.856" stroke="white" stroke-width="2.63467" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_88068_3953" x1="0" y1="19.5" x2="161.374" y2="19.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E76A52"/>
+<stop offset="1" stop-color="#E97259"/>
+</linearGradient>
+<linearGradient id="paint1_linear_88068_3953" x1="72.4531" y1="20.8221" x2="88.2612" y2="20.8221" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E76A52"/>
+<stop offset="1" stop-color="#E97259"/>
+</linearGradient>
+</defs>
+</svg>
